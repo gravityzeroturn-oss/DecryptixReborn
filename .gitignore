@@ -1,0 +1,36 @@
+# Build directories
+build/
+cmake-build-debug/
+cmake-build-release/
+out/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.pro.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compiled
+*.o
+*.obj
+*.exe
+*.a
+*.so
+*.dylib
+
+# CMake
+CMakeLists.txt.user
+CMakeUserPresets.json
+
+# Test outputs
+test_results/
+*.log
+
+# Dependencies
+*.d
